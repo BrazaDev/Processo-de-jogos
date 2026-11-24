@@ -22,6 +22,7 @@ Cada fase só começa quando a anterior passou pela porta. Dentro das fases, o t
 ### Fase 0 · Conceito (uma página)
 - **O que se faz**: uma página com: o jogo em duas frases; para quem; as **2 ou 3 estéticas** principais (o que o jogador deve sentir) [MDA]; os **verbos centrais** (o que o jogador faz a cada minuto) [Yu, dica 5]; a **plataforma e seus limites** [Politowski, sugestão 7]; o **tamanho-alvo** do jogo e a lista do que ele **não** é [Yu, dica 1; Washburn].
 - **Porta de saída**: o autor aprova a página.
+- **Aprovada pelo autor em 24/11** (os seis itens e a porta).
 
 ### Fase 1 · Pré-produção (descobrir o jogo)
 - **Protótipos com pergunta**: cada protótipo diz a pergunta, se é **descartável** ou **base** (ver 3.1), e termina quando ela tiver resposta [Cerny; Nystrom; regra da pré-produção do autor, 24/11].
