@@ -7,7 +7,7 @@
 ---
 
 ## 1. Cinco princípios
-1. **Jogável antes de documento.** Uma ideia só conta quando dá para jogar [Yu, dica 2; Cerny; Game Studios].
+1. **Jogável antes de documento.** Uma ideia só conta quando dá para jogar [Yu, dica 2; Cerny; Game Studios]. **Aprovado pelo autor em 24/11**, com este texto. Como se aplica: antes do protótipo, só a pergunta e o palpite; o registro completo vem depois, com o que foi confirmado jogando. Vale para a sensação de jogar (controle, câmera, ritmo, diversão); lore, nomes e números de tabela podem ficar no papel. Decisões de sensação tomadas só no papel são palpites até serem testadas (ex.: relógio, prisão, contêiner e fuga, de 11/11).
 2. **Decidir cedo o que é caro de mudar; deixar para jogar o que é barato.** Câmera, controle, personagem, visual próprio e tecnologia-chave são caros; números de tabela são baratos [Cerny, "3 C"; regra "Como decidir" do autor, 11/11].
 3. **Escopo pequeno e fechado.** Cortar até a borda do que é comprovadamente divertido [Yu, dicas 13 e 14; Washburn: design ambicioso demais em 22% dos relatos; Politowski: subestimar o trabalho].
 4. **Observar quem joga, não perguntar o que quer.** O que a pessoa faz vale mais que o que ela diz [Cerny; Washburn; Politowski].
