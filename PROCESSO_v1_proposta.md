@@ -69,8 +69,8 @@ Cada fase só começa quando a anterior passou pela porta. Dentro das fases, o t
 
 ## 3. As três divergências entre as fontes, com a recomendação do Claude
 1. **Protótipo jogado fora ou aproveitado?** [Cerny e Nystrom: fora; Washburn: muitos aproveitam e dão certo]. **Recomendação**: declarar no começo de cada protótipo. O **descartável** responde uma pergunta e é apagado de verdade. O **base** já nasce organizado (partes separadas, regras em dados, testes) e pode virar o jogo. **Aprovado pelo autor em 24/11.** Caso do Expedição: o protótipo do espaço nasceu descartável e cresceu (o risco descrito pelo Nystrom); a reforma decide o que dele se reaproveita.
-2. **Documento curto ou completo?** [Cerny, Game Studios, Politowski: curto e vivo; Aleem: completo]. **Recomendação**: curto antes de jogar (conceito de 1 página, resumo macro de ~5), completo **por acúmulo**: o registro de decisões, que cresce a cada decisão, faz o papel do documento completo.
-3. **Tecnologia própria ou pronta?** [Cerny: a tecnologia-chave é feita na pré-produção; Yu: não reinventar]. **Recomendação**: própria **só** no que define o jogo; o resto, pronto.
+2. **Documento curto ou completo?** [Cerny, Game Studios, Politowski: curto e vivo; Aleem: completo]. **Recomendação**: curto antes de jogar (conceito de 1 página, resumo macro de ~5), completo **por acúmulo**: o registro de decisões, que cresce a cada decisão, faz o papel do documento completo. **Aprovado pelo autor em 24/11** (junto da porta de saída da pré-produção).
+3. **Tecnologia própria ou pronta?** [Cerny: a tecnologia-chave é feita na pré-produção; Yu: não reinventar]. **Recomendação**: própria **só** no que define o jogo; o resto, pronto. **Aprovado pelo autor em 24/11** (regras de tecnologia, Fase 1).
 
 ## 4. Os documentos do processo (só seis)
 1. **Conceito** (1 página). 2. **Plano** (as fases, com as portas). 3. **Decisões** (registro com origem). 4. **Passagem** (onde paramos). 5. **Caixa de entrada** (ideias novas). 6. **Relato de fase** (o que deu certo e o que deu errado).
