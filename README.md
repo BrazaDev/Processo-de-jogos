@@ -5,8 +5,10 @@ Um processo para criar jogos do começo ao fim, pensado para servir a **qualquer
 Criado em 24/11/2026. Privado.
 
 ## Estado
-- **Etapa atual: referências** (levantar, resumir). Depois: proposta do processo versão 1, enxuta; aplicar no Expedição Galáctica; ajustar com o que aparecer.
+- **Processo versão 1 aprovado** (24/11/2026): `PROCESSO_v1.md`. **Etapa atual**: aplicar no Expedição Galáctica (começando pelo Conceito) e ajustar com o que aparecer.
 
 ## Arquivos
 - `CLAUDE.md`: combinados de trabalho com o Claude.
+- `PROCESSO_v1.md`: o processo (princípios, fases com porta de saída, documentos, como aplicar).
+- `DIARIO.md`: uma linha por ação, com a data.
 - `referencias/LEIAME.md`: as referências estudadas, o que cada uma resolve e o que serve ao processo.
