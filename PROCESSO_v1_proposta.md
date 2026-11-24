@@ -57,11 +57,15 @@ Cada fase só começa quando a anterior passou pela porta. Dentro das fases, o t
   - **Macro e micro**: o macro (resumo de ~5 páginas e tabela) dá uma linha por parte do jogo; o micro (mapa, posições, falas, números) é feito na hora de construir aquela parte. O micro pode melhorar a parte, mas não quebrar o macro (sistema novo ou mudança de papel vai para a caixa de entrada). As maquetes de tela antes do código já são um micro.
 
 ### Fase 3 · Acabamento (os últimos 10%)
-- Polimento, cortes finais e a "parte chata" (menus, salvar, transições), que já entra no plano desde o começo [Yu, dicas 7, 13 e 15].
+- Polimento, cortes finais e o **acabamento da "parte chata"**, que já entra no plano desde o começo [Yu, dicas 7, 13 e 15]. **Aqui não se decide, se completa**: todas as telas de menu prontas (não só as do primeiro jogável), transições, casos de erro (o celular fecha no meio do salvamento, falta espaço), telas de opções e de carregamento.
+- **O que é decidido antes, na pré-produção**: a aparência dos menus (guia visual, pergunta 2); quais telas existem (resumo macro); as **regras de salvar** (pergunta 4, elementos principais; testadas no primeiro jogável, pelo princípio 1). No Expedição, os pontos de salvamento na enfermaria e a "foto" ao sair já estão nas Decisões (tema 2), como palpite a testar.
 - **Porta de saída**: o autor joga do começo ao fim sem travar.
+- **Fase 3 aprovada pelo autor em 24/11**, com esta correção (separar decidir de completar).
 
 ### Fase 4 · Lançamento e relato
 - Publicar e escrever o **relato final**; ele alimenta a versão 2 do processo [Politowski; Washburn].
+- **Fase 4 aprovada pelo autor em 24/11.** Publicar só quando o autor pedir.
+- **As cinco fases estão aprovadas (24/11).**
 
 ## 3. As três divergências entre as fontes, com a recomendação do Claude
 1. **Protótipo jogado fora ou aproveitado?** [Cerny e Nystrom: fora; Washburn: muitos aproveitam e dão certo]. **Recomendação**: declarar no começo de cada protótipo. O **descartável** responde uma pergunta e é apagado de verdade. O **base** já nasce organizado (partes separadas, regras em dados, testes) e pode virar o jogo. **Aprovado pelo autor em 24/11.** Caso do Expedição: o protótipo do espaço nasceu descartável e cresceu (o risco descrito pelo Nystrom); a reforma decide o que dele se reaproveita.
