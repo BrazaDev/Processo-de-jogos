@@ -51,6 +51,10 @@ Cada fase só começa quando a anterior passou pela porta. Dentro das fases, o t
 - **Estimativa pelos tempos reais** do primeiro jogável, não por intuição [Cerny; Politowski, sugestão 4].
 - **Testes automáticos** e **abrir o jogo e olhar** antes de dar algo por pronto [Nystrom; Game Studios; GTA; protocolo de testes do Expedição].
 - **Testes com pessoas** de 2 a 5 vezes ao longo da produção [Cerny].
+- **Fase 2 (produção) aprovada pelo autor em 24/11**, com estes esclarecimentos:
+  - **Funcionalidade** = um pedaço do jogo que o jogador usa ou vê funcionando e que dá para testar sozinho; cabe numa frase do ponto de vista do jogador (ex.: "o jogador compra granadas na loja da estação"). Um sistema grande vira várias funcionalidades (ex.: reputação → ganhar com missão; desconto na loja; recusa de entrada). Mudar cor ou número é **ajuste**, e vários ajustes podem ir juntos.
+  - **Convivência com o combinado "o máximo possível por versão"**: numa mesma sessão podem sair várias funcionalidades, mas cada uma é terminada, testada e salva antes de começar a próxima; não deixar várias pela metade.
+  - **Macro e micro**: o macro (resumo de ~5 páginas e tabela) dá uma linha por parte do jogo; o micro (mapa, posições, falas, números) é feito na hora de construir aquela parte. O micro pode melhorar a parte, mas não quebrar o macro (sistema novo ou mudança de papel vai para a caixa de entrada). As maquetes de tela antes do código já são um micro.
 
 ### Fase 3 · Acabamento (os últimos 10%)
 - Polimento, cortes finais e a "parte chata" (menus, salvar, transições), que já entra no plano desde o começo [Yu, dicas 7, 13 e 15].
