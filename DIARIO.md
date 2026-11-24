@@ -1,0 +1,19 @@
+# Diário do processo
+
+Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesmo salvamento da ação (decisão do autor, 24/11/2026). Serve para medir o tempo real das coisas e de matéria para o relato de fase. O detalhe fica nos outros documentos.
+
+- 24/11 · Expedição: plano reorganizado em pré-produção (espaço → Direção de arte → plano da reforma) e produção; Ancestrais e consumíveis depois da reforma; regras da pré-produção aprovadas (repositório `imersaogit`).
+- 24/11 · Decidido criar um processo de criação de jogos reutilizável, aplicado ao Expedição "do zero nas decisões".
+- 24/11 · Criado o repositório `processo-de-jogos` (privado, ramo principal `processo-main`).
+- 24/11 · Referências lidas: Claude Code Game Studios e GTA do Guanabara.
+- 24/11 · Referências lidas: Method (Cerny 2002), Zaman 2010 (controles de toque), Game Programming Patterns (amostra).
+- 24/11 · Referências lidas: Politowski 2021 e 2016.
+- 24/11 · Referências lidas: Derek Yu 2010, MDA 2004, Washburn 2016, Aleem 2016 (PDFs enviados pelo autor).
+- 24/11 · Proposta do processo versão 1 entregue.
+- 24/11 · Aprovada a estrutura de 5 fases com porta de saída.
+- 24/11 · Aprovados os 5 princípios (o 4 com ajuste: ao vivo, gravação pela pessoa e telemetria).
+- 24/11 · Aprovada a Fase 0 (Conceito).
+- 24/11 · Aprovada a Fase 1 (pré-produção): ordem das 4 perguntas, protótipo descartável ou base, regras de tecnologia, prazo-limite, porta de saída.
+- 24/11 · Aprovada a Fase 2 (produção).
+- 24/11 · Aprovadas as Fases 3 e 4 (com a correção: decidir antes, completar no acabamento).
+- 24/11 · Aprovados os 7 documentos do processo, com este Diário.
