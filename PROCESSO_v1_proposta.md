@@ -14,6 +14,7 @@
 5. **Tudo registrado, com origem, e cada fase fecha com um relato** do que deu certo e do que deu errado [Politowski e Washburn usam esses relatos como fonte; Decisões e Histórico do Expedição].
 
 ## 2. As fases, com porta de entrada e de saída
+**Estrutura aprovada pelo autor em 24/11** (5 fases, cada uma com a sua porta de saída: a lista do que precisa estar pronto para a fase acabar). O conteúdo de cada fase ainda passa item por item.
 Cada fase só começa quando a anterior passou pela porta. Dentro das fases, o trabalho anda em **ciclos curtos** [Politowski 2016: 55% dos projetos iterativos; Aleem: modelo incremental].
 
 ### Fase 0 · Conceito (uma página)
