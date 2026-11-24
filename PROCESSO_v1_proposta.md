@@ -27,6 +27,11 @@ Cada fase só começa quando a anterior passou pela porta. Dentro das fases, o t
 ### Fase 1 · Pré-produção (descobrir o jogo)
 - **Protótipos com pergunta**: cada protótipo diz a pergunta, se é **descartável** ou **base** (ver 3.1), e termina quando ela tiver resposta [Cerny; Nystrom; regra da pré-produção do autor, 24/11].
 - **Ordem das perguntas**: 1) **personagem, câmera e controle juntos** [Cerny, "3 C"]; 2) **visual próprio, dentro do jogo**, não em desenho solto [Cerny]; 3) **tecnologia-chave** (o que define a sensação do jogo) e os limites do aparelho [Cerny; Politowski]; 4) num jogo com partes ligadas por inventário, reputação e história, **os elementos principais e a história** [Cerny, jogo "holístico"].
+  - **Ordem aprovada pelo autor em 24/11**, com estes esclarecimentos:
+    - **1, os "3 C"**: decididos juntos, num mesmo protótipo, porque mudar um obriga a ajustar os outros (não viram um sistema só). Personagem = o que o jogador controla (aparência, tamanho na tela, movimento, ações); câmera = de onde vê (distância, ângulo, como segue); controle = como os dedos viram ações. Valem para cada "personagem" que o jogador controla (no Expedição: a nave e o herói a pé).
+    - **2, visual próprio**: decide as **regras de desenho** e o **guia de identidade**, provados no jogo, no aparelho, em movimento, com **um exemplo de cada tipo, de preferência os difíceis** (ex.: um personagem fora do padrão humano, um chefão grande, um animal que se move diferente). Não se desenham todos os personagens; o resto é produção, seguindo o guia.
+    - **3 e 4 conversam pelo Conceito**: o Conceito dá a ideia geral; o 3 mede os limites reais no aparelho; o 4 faz a lista de personagens, lugares e itens dentro desses limites. Se o 4 pedir além do limite: melhorar a tecnologia ou cortar (decisão do autor, caso a caso). Comportamento dos personagens entra por exemplos representativos.
+    - A ordem é a de **fechar** as decisões, não uma fila rígida; a lore pode andar em paralelo.
 - **Tecnologia em duas trilhas**: a definitiva anda em paralelo com uma provisória e simples, só para testar a jogabilidade [Cerny].
 - **Ferramentas escolhidas aqui** (motor, bibliotecas), porque trocar na produção custa caro [Politowski, sugestão 9].
 - **Prazo-limite** combinado no começo da fase, para a pré-produção não virar eterna [Cerny].
