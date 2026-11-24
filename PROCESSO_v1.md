@@ -1,6 +1,6 @@
-# Processo de criação de jogos · versão 1 (PROPOSTA, 24/11/2026)
+# Processo de criação de jogos · versão 1 (APROVADO pelo autor em 24/11/2026)
 
-**Estado**: proposta do Claude, aguardando o autor item por item. Nada aqui está decidido.
+**Estado**: **aprovado por inteiro pelo autor em 24/11/2026**, item por item (as marcas "Aprovado" em cada parte). Mudanças futuras: corrigir no lugar, com uma linha "antes: ...".
 **Fontes**: todas em `referencias/LEIAME.md`. Entre colchetes, de onde veio cada escolha.
 **Regra da versão 1**: enxuta. Poucas peças, aplicadas logo, ajustadas com o uso [decisão do autor, 24/11; medição do Game Studios].
 
@@ -83,8 +83,9 @@ O Expedição já tem 3, 4 e parte do 2; faltam o 1, o 5, o 6 e o 7. Os document
 3. **Definir o primeiro jogável** do Expedição: qual trecho pequeno, com qualidade final, prova o jogo.
 4. **Combinar o prazo-limite** da pré-produção.
 5. **Escrever o relato** da fase que acabou (de 25/10 a 24/11: o jogo P5o e o protótipo do espaço), como primeiro teste do item 6 da seção 4.
+**Os cinco passos foram aprovados pelo autor em 24/11** e registrados nas Decisões do Expedição (tema 1), com as três mudanças da seção 6.
 
-## 6. Autoavaliação: contradições com o que já foi decidido
+## 6. Autoavaliação: contradições com o que já foi decidido (resolvidas em 24/11 nas Decisões do Expedição, tema 1: Conceito primeiro; espaço dividido em decisões caras e conteúdo; personagem junto da câmera e do controle; o tamanho do jogo e os testes com pessoas entram no Conceito e na porta da pré-produção)
 1. **"Terminar o desenho do espaço" (decisão de 24/11, passo 1 da pré-produção)** mistura duas coisas: decisões caras (escala, territórios, mapa 2D) e **conteúdo** (planetas 5 a 7, luas, gigante gasoso). Pelo processo, conteúdo é produção. Sugestão: na pré-produção, só as decisões caras e o que entrar no primeiro jogável.
 2. **Direção de arte (24/11)**: a ordem decidida é câmera → controle → estilo e identidade. Pelo Cerny, o **personagem** entra junto da câmera e do controle, não só no estilo.
 3. **Ordem das fases de 24/11**: o processo põe o **Conceito** antes de tudo; o plano de 24/11 começa pelo espaço.

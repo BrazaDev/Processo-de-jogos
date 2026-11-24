@@ -18,3 +18,4 @@ Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesm
 - 24/11 · Aprovadas as Fases 3 e 4 (com a correção: decidir antes, completar no acabamento).
 - 24/11 · Aprovados os 7 documentos do processo, com este Diário.
 - 24/11 · Expedição: primeiro teste com outra pessoa (uma amiga preferiu o P5o 2D ao protótipo 3D); tendência do autor para um jogo só 2D registrada para o Conceito.
+- 24/11 · Aprovados os 5 passos de aplicação ao Expedição; processo versão 1 aprovado por inteiro (arquivo renomeado para PROCESSO_v1.md); plano do Expedição atualizado (Decisões, tema 1).
