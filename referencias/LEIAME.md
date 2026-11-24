@@ -3,16 +3,55 @@
 O que cada referência resolve e o que serve ao processo. Mais nova em cima. Marcar **conferido** só o que o Claude leu na fonte.
 
 ## Pendentes (a levantar)
-- **Bloqueados na rede da sessão em 24/11 (o autor baixa e manda na conversa)**:
-  - **MDA** (Hunicke, LeBlanc e Zubek, 2004; 5 páginas; a base teórica citada pelo Game Studios): `https://users.cs.northwestern.edu/~hunicke/MDA.pdf`
-  - **Washburn e colegas 2016**, 155 relatos de projetos (só o resumo que o Politowski 2021 faz dele foi lido): `https://thomas-zimmermann.com/publications/files/washburn-icse-2016.pdf`
-  - **Aleem, Capretz e Ahmed 2016**, revisão sistemática do ciclo de produção de jogos (revista com revisão por pares, acesso aberto): `https://jserd.springeropen.com/articles/10.1186/s40411-016-0032-7`
-  - **"Finishing a Game"**, de Derek Yu (criador do Spelunky; relato de prática, não pesquisa): `https://makegames.tumblr.com/post/1136623767/finishing-a-game`
 - **Livros de design de jogos**: *Game Design Workshop* (Tracy Fullerton; criar testando, com protótipos desde cedo) e *The Art of Game Design* (Jesse Schell). Pagos: o autor decide se compra.
 - ***Game Programming Patterns***: o resto do livro (a amostra está lida, abaixo). Grátis no site do autor.
 - **Palestras da GDC** sobre pré-produção e protótipos.
 - **Controles de toque**: manuais da Apple e do Android (tamanho mínimo de toque); Parhi e colegas 2006 (tamanho de alvo para o polegar, citado por Zaman 2010; a conferir na fonte); estudos do grupo da Universidade de York (`yorku.ca/mack/mhci2013a.html`). **Descartado**: Baldauf e colegas 2015 (é sobre o celular como controle **de outra tela**, não sobre jogar na própria tela).
 - Sites bloqueados na rede da sessão (24/11): `gameprogrammingpatterns.com`, `gdcvault.com`, `dl.acm.org`, `en.wikipedia.org`. O cartão de liberação não apareceu para o autor no celular; ele baixa e manda na conversa, ou libera nas configurações do ambiente.
+
+## "Finishing a Game", de Derek Yu (17/09/2010) (lido em 24/11; `Yu_2010_Finishing_a_Game.pdf`, baixado pelo autor do blog dele, completo: 15 dicas e o fecho)
+Relato de prática do criador do Spelunky (não é pesquisa). Tese: **terminar é uma habilidade**, não só uma etapa.
+1. **Escolher uma ideia com potencial**: a que você quer fazer (o processo é gostoso), quer ver pronta e sabe fazer, **e** cabe no tempo e nos recursos que você tem.
+2. **Começar o jogo de fato**: escrever a ideia, o documento ou montar o motor **não é começar**; "um jogo dá para jogar".
+3. **Não fazer a própria tecnologia se não precisar**; o Spelunky original foi feito no Game Maker.
+4. **Protótipo primeiro**, com o que tiver à mão.
+5. **O centro do jogo (as ações básicas) tem que ser divertido**; ele guia o resto e é o que sobra quando for preciso cortar.
+6. Parceiros bons, ou trabalhar sozinho enquanto der; usar arte e som provisórios.
+7. **A parte chata é normal**: menus, transições, salvar e carregar; dimensionar o projeto para não afogar nela.
+8. Usar prazos de verdade (concursos, eventos).
+9. **Seguir em frente**: travou numa parte, faça a próxima; tenha o esboço do jogo inteiro.
+10. Cuidar da saúde física e mental.
+11. **Parar de dar desculpa para recomeçar do zero**: o código sempre vai estar bagunçado; recomeçando, você chega no mesmo ponto de novo. Se a bagunça atrapalha de verdade, faça uma "cirurgia" localizada.
+12. **Ideia nova que obrigaria a refazer o jogo: guarde para o próximo.**
+13. **Cortar**: atrasou, corte até a borda do que é comprovadamente divertido.
+14. **Se desistir, diminua o próximo projeto**, não aumente.
+15. **Os últimos 10% levam muito tempo** (detalhes, polimento).
+- **Alerta para o Expedição Galáctica**: as dicas 11, 12 e 14 vão contra "recomeçar do zero" e "jogo cada vez maior". Por isso a decisão de 24/11 é **do zero nas decisões, não no material**, e a pré-produção precisa terminar com um escopo **menor e fechado**.
+- Links citados no texto (fóruns, IGF, Ludum Dare): não são necessários.
+
+## Hunicke, LeBlanc e Zubek (2004) · "MDA: A Formal Approach to Game Design and Game Research" (lido em 24/11; `Hunicke_LeBlanc_Zubek_2004_MDA.pdf`; oficina da AAAI 2004; ensinado na GDC de 2001 a 2004)
+- **Três camadas**: **Mecânica** (as regras e os dados: ações, armas, dados, números), **Dinâmica** (o que acontece quando as regras rodam com o jogador: blefe, acampar, a diferença entre ricos e pobres no Banco Imobiliário que só cresce) e **Estética** (as emoções que se quer provocar no jogador).
+- **Dois pontos de vista**: o designer constrói de baixo para cima (mecânica → dinâmica → estética); o jogador sente de cima para baixo. Pensar a partir do jogador leva a um design **guiado pela experiência, não por lista de funções**.
+- **Oito tipos de diversão** (em vez de "divertido"): **Sensação** (prazer dos sentidos), **Fantasia** (faz de conta), **Narrativa** (drama), **Desafio** (corrida de obstáculos), **Companheirismo** (social), **Descoberta** (território desconhecido), **Expressão** (deixar sua marca, se descobrir) e **Passatempo** ("submission"). Cada jogo mistura vários, em doses diferentes.
+- **Uso no processo**: definir as estéticas desejadas → pensar as dinâmicas que as produzem → só então escolher as mecânicas; depois **testar e ajustar** os números em ciclos. O exemplo do "pega-pega com bebê" mostra que mudar a estética-alvo muda a mecânica inteira.
+- **Para o Expedição Galáctica** (sugestão do Claude): escrever no resumo do jogo as 2 ou 3 estéticas principais (candidatas: Descoberta, Fantasia, Desafio, Narrativa) serve de bússola para cortar o que não serve a elas.
+
+## Washburn, Sathiyanarayanan, Nagappan, Zimmermann e Bird (2016) · "What went right and what went wrong: an analysis of 155 postmortems from game development" (lido em 24/11; `Washburn_et_al_2016_155_postmortems.pdf`; conferência ICSE 2016, com revisão por pares; Instituto de Tecnologia de Rochester e Microsoft Research)
+- **O estudo**: 155 relatos do site Gamasutra (16 anos), classificados em 22 categorias. 74% das equipes tinham até 20 pessoas.
+- **O que mais deu certo**: **design do jogo (50%)**: um "gancho" que prende o jogador e **visão clara**; **processo (43%)**: tempo de planejamento antes de produzir, **protótipos** e ciclos curtos ("um mês a mais de pré-produção faz toda a diferença", de um dos relatos); equipe (40%); arte (39%).
+- **O que mais deu errado**: imprevistos (37%; pior em equipes novas); **cronograma (25%)**: estimativa otimista, tarefas esquecidas, mudanças de design no fim; **processo (24%)**: pouco planejamento antes de começar ("cada um tinha uma imagem diferente do jogo na cabeça"); **design (22%)**: **ambicioso demais** ("cada função parecia possível, mas somadas eram uma quantidade enorme de trabalho") e conceitos que confundiam o jogador.
+- **Conselhos**: conceito bem definido antes de produzir; pensar na execução ao desenhar e ter plano B; testar com jogadores os conceitos-chave antes de lançar; listar todas as tarefas para estimar cada uma.
+- **Diferenças**: equipes pequenas (até 20) relataram design bom mais vezes (61% contra 50%), mas **imprevistos bem mais vezes (50% contra 26%)**. Quem publicou sozinho testou melhor, mas teve ferramentas piores.
+- **Divergência com Cerny e Nystrom**: muitas equipes **aproveitaram o protótipo como base** do jogo, e relatam isso como acerto.
+- **Limites**: relatos escritos por quem quis publicar; classificação feita pelos autores.
+
+## Aleem, Capretz e Ahmed (2016) · "Game development software engineering process life cycle: a systematic review" (lido em 24/11; `Aleem_Capretz_Ahmed_2016_ciclo_de_producao_revisao.pdf`; *Journal of Software Engineering Research and Development* 4:6, com revisão por pares, acesso aberto)
+- **O estudo**: revisão de **148 artigos acadêmicos** de 2000 a 2015 sobre o processo de fazer jogos. É mais um **mapa da pesquisa** do que um guia prático.
+- **Fases**: divide em **pré-produção, produção e pós-produção** e mostra que outros autores usam de 4 a 6 fases. A mais completa citada (Ramadan e Widyani 2013): **início** (conceito bruto), **pré-produção** (design e protótipo), **produção**, **teste**, **beta** (testadores de fora) e **lançamento**.
+- **Na pré-produção**, os temas são: gestão, requisitos (difíceis porque "diversão" não se mede como função), documento de design, **protótipo** (esclarece as mecânicas e permite avaliar a experiência cedo), ferramentas e **gestão de riscos**.
+- **Processos**: cascata é difícil de voltar atrás; os métodos ágeis (ciclos curtos) são os mais usados em jogos; vários autores defendem o modelo **incremental** (cascata por fora, ciclos por dentro).
+- **Divergência com Cerny**: a revisão diz que um documento de design **completo** leva a um jogo melhor; Cerny é contra o documento grande antes de jogar. Os dois concordam que o documento ruim causa retrabalho.
+- **Conclusão dos autores**: ainda não há um conjunto firme de boas práticas para jogos; a pós-produção (testes, qualidade, marketing) é a menos estudada.
 
 ## Politowski, Petrillo, Ullmann e Guéhéneuc (2021) · "Game industry problems: An extensive analysis of the gray literature" (lido em 24/11; `Politowski_et_al_2021_Game_industry_problems_preprint.pdf`, pré-print do arXiv 2009.02440v3; publicado na revista *Information and Software Technology* 134, 2021, com revisão por pares)
 - **O estudo**: **200 relatos de fim de projeto** ("postmortems": o que deu certo e o que deu errado), de 1997 a 2019, com **927 problemas** em 20 tipos. Um dos autores é da Unijuí (RS).
@@ -26,7 +65,7 @@ O que cada referência resolve e o que serve ao processo. Mais nova em cima. Mar
   - **Ferramentas**: escolher motor e ferramentas **na pré-produção**, porque trocar na produção custa caro.
   - **Estimativa**: não confiar só na intuição; guardar dados dos projetos passados para estimar os próximos.
 - **Processo**: a maioria dos estúdios divide em pré-produção (equipe pequena, protótipo, achar a diversão), produção e pós-produção. Os relatos quase nunca falam de **testes automáticos**, só de testes com jogadores; os autores suspeitam que o teste é fraco na indústria.
-- **O que ele diz de outros estudos** (seção 5, a conferir nas fontes): Callele 2005 (50 relatos: a maioria dos fracassos vem da **passagem mal feita da pré-produção para a produção**); Petrillo 2009 (20 relatos: escopo, funções inchando e cortes de funções); Kanode e Haddad 2009 (manter o escopo realista e reservar tempo para explorar); **Washburn 2016** (155 relatos: design ambicioso demais 22%, processo 24%, cronograma 25%; conselho: pensar na execução ao desenhar e testar cedo os conceitos-chave); Edholm 2017 (45% dos relatos citam "crunch", trabalho em excesso no fim).
+- **O que ele diz de outros estudos** (seção 5; Washburn já conferido na fonte, acima; os outros a conferir): Callele 2005 (50 relatos: a maioria dos fracassos vem da **passagem mal feita da pré-produção para a produção**); Petrillo 2009 (20 relatos: escopo, funções inchando e cortes de funções); Kanode e Haddad 2009 (manter o escopo realista e reservar tempo para explorar); Edholm 2017 (45% dos relatos citam "crunch", trabalho em excesso no fim).
 - **Limites**: relatos escritos por quem quis publicar (mais estúdios que deram certo); classificação feita pelos autores.
 
 ## Politowski, Fontoura, Petrillo e Guéhéneuc (2016) · "Are the old days gone? A survey on actual software engineering processes in video game industry" (lido em 24/11; `Politowski_et_al_2016_Old_days_gone_preprint.pdf`; oficina GAS, junto da conferência ICSE 2016)
@@ -73,6 +112,9 @@ Cerny produziu Crash Bandicoot, Spyro e Jak and Daxter. A palestra é sobre jogo
 - **Controle feito para o toque, não imitando botões físicos** (Zaman 2010); botões ligados a ações trocáveis (Nystrom, Command).
 - **Organização e testes automáticos desde o começo** (GTA do Guanabara; Nystrom).
 - **Comparando com as pesquisas de relatos de projetos** (Politowski 2021, que também resume Callele, Petrillo, Kanode e Washburn): os problemas mais comuns são exatamente os que o Cerny ataca: **escopo grande demais, estimativa otimista, visão de design pouco clara, jogo sem graça e pré-produção pulada ou mal fechada**. As soluções que os desenvolvedores propõem também batem: mais protótipo e teste com jogadores na pré-produção, documento curto e vivo, design simples, escolher ferramentas e conhecer o aparelho-alvo antes de produzir. **Divergência**: as pesquisas falam pouco de testes automáticos; Nystrom, o Game Studios e o GTA do Guanabara recomendam.
+- **Pontos de acordo entre quase todas** (Cerny, Washburn, Politowski, Aleem, Yu, Game Studios): separar pré-produção de produção; protótipo cedo; centro do jogo divertido e visão clara antes de produzir; escopo realista e disposição para cortar; testar com jogadores observando o que fazem.
+- **Divergências a decidir na proposta**: (1) **protótipo jogado fora** (Cerny, Nystrom) ou **aproveitado** (muitos relatos do Washburn); (2) **documento curto** (Cerny, Game Studios, Politowski) ou **completo** (revisão do Aleem); (3) **fazer a própria tecnologia** (Cerny: a tecnologia-chave é feita na pré-produção) ou **usar o que existe** (Yu). Para o Expedição, a dobra, a lente e o disco já são tecnologia própria; o resto pode vir de biblioteca (ver a escolha de motor na reforma).
+- **Medir o próprio processo**: os relatos de fim de projeto ("postmortem": o que deu certo e o que deu errado) são a fonte de todas essas pesquisas. Sugestão do Claude: o processo do autor termina cada fase com um relato curto desses, que vira matéria para melhorar o processo.
 - **Ciclos curtos** são o processo mais comum hoje (Politowski 2016: 55% iterativos), mas a pré-produção continua separada da produção na maioria dos estúdios (Politowski 2021). Os dois convivem: ciclos curtos **dentro** de cada fase.
 
 ## Claude Code Game Studios (lido em 24/11; conferido no ramo `teste-game-studios` do `imersaogit`)
