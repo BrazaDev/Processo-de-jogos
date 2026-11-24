@@ -1,0 +1,71 @@
+# Processo de criação de jogos · versão 1 (PROPOSTA, 24/11/2026)
+
+**Estado**: proposta do Claude, aguardando o autor item por item. Nada aqui está decidido.
+**Fontes**: todas em `referencias/LEIAME.md`. Entre colchetes, de onde veio cada escolha.
+**Regra da versão 1**: enxuta. Poucas peças, aplicadas logo, ajustadas com o uso [decisão do autor, 24/11; medição do Game Studios].
+
+---
+
+## 1. Cinco princípios
+1. **Jogável antes de documento.** Uma ideia só conta quando dá para jogar [Yu, dica 2; Cerny; Game Studios].
+2. **Decidir cedo o que é caro de mudar; deixar para jogar o que é barato.** Câmera, controle, personagem, visual próprio e tecnologia-chave são caros; números de tabela são baratos [Cerny, "3 C"; regra "Como decidir" do autor, 11/11].
+3. **Escopo pequeno e fechado.** Cortar até a borda do que é comprovadamente divertido [Yu, dicas 13 e 14; Washburn: design ambicioso demais em 22% dos relatos; Politowski: subestimar o trabalho].
+4. **Observar quem joga, não perguntar o que quer.** O que a pessoa faz vale mais que o que ela diz [Cerny; Washburn; Politowski].
+5. **Tudo registrado, com origem, e cada fase fecha com um relato** do que deu certo e do que deu errado [Politowski e Washburn usam esses relatos como fonte; Decisões e Histórico do Expedição].
+
+## 2. As fases, com porta de entrada e de saída
+Cada fase só começa quando a anterior passou pela porta. Dentro das fases, o trabalho anda em **ciclos curtos** [Politowski 2016: 55% dos projetos iterativos; Aleem: modelo incremental].
+
+### Fase 0 · Conceito (uma página)
+- **O que se faz**: uma página com: o jogo em duas frases; para quem; as **2 ou 3 estéticas** principais (o que o jogador deve sentir) [MDA]; os **verbos centrais** (o que o jogador faz a cada minuto) [Yu, dica 5]; a **plataforma e seus limites** [Politowski, sugestão 7]; o **tamanho-alvo** do jogo e a lista do que ele **não** é [Yu, dica 1; Washburn].
+- **Porta de saída**: o autor aprova a página.
+
+### Fase 1 · Pré-produção (descobrir o jogo)
+- **Protótipos com pergunta**: cada protótipo diz a pergunta, se é **descartável** ou **base** (ver 3.1), e termina quando ela tiver resposta [Cerny; Nystrom; regra da pré-produção do autor, 24/11].
+- **Ordem das perguntas**: 1) **personagem, câmera e controle juntos** [Cerny, "3 C"]; 2) **visual próprio, dentro do jogo**, não em desenho solto [Cerny]; 3) **tecnologia-chave** (o que define a sensação do jogo) e os limites do aparelho [Cerny; Politowski]; 4) num jogo com partes ligadas por inventário, reputação e história, **os elementos principais e a história** [Cerny, jogo "holístico"].
+- **Tecnologia em duas trilhas**: a definitiva anda em paralelo com uma provisória e simples, só para testar a jogabilidade [Cerny].
+- **Ferramentas escolhidas aqui** (motor, bibliotecas), porque trocar na produção custa caro [Politowski, sugestão 9].
+- **Prazo-limite** combinado no começo da fase, para a pré-produção não virar eterna [Cerny].
+- **Porta de saída** (as três juntas) [Cerny]:
+  1. **Primeiro jogável**: um trecho pequeno com **qualidade final**, mostrando tudo o que o jogador faz, os inimigos ou obstáculos, a tecnologia-chave pronta, a direção de arte e um pouco de variedade.
+  2. **Resumo macro** de ~5 páginas e uma **tabela de uma página** do jogo inteiro (o que acontece em cada parte); a história firme.
+  3. **Teste com pessoas** jogando o primeiro jogável, observadas.
+- **Decisão na porta**: seguir, mudar ou **diminuir**. Se o primeiro jogável não for bom, a produção não vai consertar [Cerny; Yu, dica 14].
+
+### Fase 2 · Produção (construir o jogo)
+- **Uma funcionalidade por ciclo**, testada e salva antes da próxima [Game Studios; GTA do Guanabara].
+- **Detalhe de cada parte feito na hora** (o "micro design"), sem quebrar o resumo macro [Cerny].
+- **Caixa de entrada**: ideia nova não entra no meio; a que obrigaria a refazer o jogo vai para o **próximo jogo** [regra do autor, 24/11; Yu, dica 12].
+- **Estimativa pelos tempos reais** do primeiro jogável, não por intuição [Cerny; Politowski, sugestão 4].
+- **Testes automáticos** e **abrir o jogo e olhar** antes de dar algo por pronto [Nystrom; Game Studios; GTA; protocolo de testes do Expedição].
+- **Testes com pessoas** de 2 a 5 vezes ao longo da produção [Cerny].
+
+### Fase 3 · Acabamento (os últimos 10%)
+- Polimento, cortes finais e a "parte chata" (menus, salvar, transições), que já entra no plano desde o começo [Yu, dicas 7, 13 e 15].
+- **Porta de saída**: o autor joga do começo ao fim sem travar.
+
+### Fase 4 · Lançamento e relato
+- Publicar e escrever o **relato final**; ele alimenta a versão 2 do processo [Politowski; Washburn].
+
+## 3. As três divergências entre as fontes, com a recomendação do Claude
+1. **Protótipo jogado fora ou aproveitado?** [Cerny e Nystrom: fora; Washburn: muitos aproveitam e dão certo]. **Recomendação**: declarar no começo de cada protótipo. O **descartável** responde uma pergunta e é apagado de verdade. O **base** já nasce organizado (partes separadas, regras em dados, testes) e pode virar o jogo.
+2. **Documento curto ou completo?** [Cerny, Game Studios, Politowski: curto e vivo; Aleem: completo]. **Recomendação**: curto antes de jogar (conceito de 1 página, resumo macro de ~5), completo **por acúmulo**: o registro de decisões, que cresce a cada decisão, faz o papel do documento completo.
+3. **Tecnologia própria ou pronta?** [Cerny: a tecnologia-chave é feita na pré-produção; Yu: não reinventar]. **Recomendação**: própria **só** no que define o jogo; o resto, pronto.
+
+## 4. Os documentos do processo (só seis)
+1. **Conceito** (1 página). 2. **Plano** (as fases, com as portas). 3. **Decisões** (registro com origem). 4. **Passagem** (onde paramos). 5. **Caixa de entrada** (ideias novas). 6. **Relato de fase** (o que deu certo e o que deu errado).
+O Expedição já tem 3, 4 e parte do 2; faltam o 1, o 5 e o 6.
+
+## 5. Como aplicar no Expedição Galáctica ("do zero nas decisões")
+1. **Escrever o Conceito** do zero, com o autor, usando a lore e o jogo atual como matéria-prima. Inclui as estéticas principais e o **tamanho-alvo**.
+2. **Passar o material pelas fases**: o que já responde uma pergunta da pré-produção (exemplo: o protótipo do espaço é tecnologia-chave) e o que falta (personagem, câmera e controle; visual próprio; história e fio condutor).
+3. **Definir o primeiro jogável** do Expedição: qual trecho pequeno, com qualidade final, prova o jogo.
+4. **Combinar o prazo-limite** da pré-produção.
+5. **Escrever o relato** da fase que acabou (de 25/10 a 24/11: o jogo P5o e o protótipo do espaço), como primeiro teste do item 6 da seção 4.
+
+## 6. Autoavaliação: contradições com o que já foi decidido
+1. **"Terminar o desenho do espaço" (decisão de 24/11, passo 1 da pré-produção)** mistura duas coisas: decisões caras (escala, territórios, mapa 2D) e **conteúdo** (planetas 5 a 7, luas, gigante gasoso). Pelo processo, conteúdo é produção. Sugestão: na pré-produção, só as decisões caras e o que entrar no primeiro jogável.
+2. **Direção de arte (24/11)**: a ordem decidida é câmera → controle → estilo e identidade. Pelo Cerny, o **personagem** entra junto da câmera e do controle, não só no estilo.
+3. **Ordem das fases de 24/11**: o processo põe o **Conceito** antes de tudo; o plano de 24/11 começa pelo espaço.
+4. **Escopo**: o plano atual tem 120 sessões ou mais (estimativa de 04/11). Pelas fontes [Yu; Washburn], o Conceito deve definir um tamanho-alvo e, provavelmente, **menor**.
+5. **Testes com pessoas**: o Expedição só foi testado pelo autor. O processo pede observar outras pessoas jogando (o amigo do autor é um candidato).
