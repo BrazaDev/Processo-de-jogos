@@ -41,6 +41,8 @@ Cada fase só começa quando a anterior passou pela porta. Dentro das fases, o t
   2. **Resumo macro** de ~5 páginas e uma **tabela de uma página** do jogo inteiro (o que acontece em cada parte); a história firme.
   3. **Teste com pessoas** jogando o primeiro jogável, observadas.
 - **Decisão na porta**: seguir, mudar ou **diminuir**. Se o primeiro jogável não for bom, a produção não vai consertar [Cerny; Yu, dica 14].
+- **Porta de saída aprovada pelo autor em 24/11.** Se o primeiro jogável não for bom, o jogo **não sai** da pré-produção; três caminhos, à escolha do autor: (1) **ajustar** (nova versão do trecho, guiada pelos testes; o Cerny conta umas cinco tentativas até o jogo se definir); (2) **diminuir** (volta ao Conceito); (3) **parar ou guardar** e levar o aprendizado a outro jogo. Dentro do prazo-limite, ajusta-se à vontade; no prazo, escolhe-se. Nada se perde: fica nas Decisões e no relato de fase. O "primeiro jogável" é o que a indústria chama de **"vertical slice"** (de memória do Claude, a conferir).
+- **Fase 1 (pré-produção) aprovada por inteiro em 24/11.**
 
 ### Fase 2 · Produção (construir o jogo)
 - **Uma funcionalidade por ciclo**, testada e salva antes da próxima [Game Studios; GTA do Guanabara].
