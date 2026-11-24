@@ -12,4 +12,5 @@ Um processo reutilizável de criação de jogos (ver `README.md`). O primeiro jo
 - **Fontes**: conferir antes de citar. Vale livro, manual oficial e revista com revisão por pares; arXiv sozinho só como pista; matéria de jornal nunca como fonte. O que não foi conferido diz "a conferir".
 - **Processo enxuto primeiro** (decisão do autor, 24/11/2026): o processo não pode virar o projeto. Versão 1 pequena, aplicada logo, ajustada com o uso.
 - Repositório **privado**. Não publicar nada sem o autor pedir.
+- O ramo principal se chama **`processo-main`** (decisão do autor, 24/11/2026) e é a fonte única. Cada sessão trabalha no seu ramo e, no fim, o trabalho é juntado ao principal com o ok do autor.
 - O autor não mexe no GitHub: o Claude abre e conclui os pedidos de junção quando ele autorizar na conversa.
