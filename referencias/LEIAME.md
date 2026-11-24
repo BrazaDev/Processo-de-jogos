@@ -3,11 +3,37 @@
 O que cada referência resolve e o que serve ao processo. Mais nova em cima. Marcar **conferido** só o que o Claude leu na fonte.
 
 ## Pendentes (a levantar)
+- **Bloqueados na rede da sessão em 24/11 (o autor baixa e manda na conversa)**:
+  - **MDA** (Hunicke, LeBlanc e Zubek, 2004; 5 páginas; a base teórica citada pelo Game Studios): `https://users.cs.northwestern.edu/~hunicke/MDA.pdf`
+  - **Washburn e colegas 2016**, 155 relatos de projetos (só o resumo que o Politowski 2021 faz dele foi lido): `https://thomas-zimmermann.com/publications/files/washburn-icse-2016.pdf`
+  - **Aleem, Capretz e Ahmed 2016**, revisão sistemática do ciclo de produção de jogos (revista com revisão por pares, acesso aberto): `https://jserd.springeropen.com/articles/10.1186/s40411-016-0032-7`
+  - **"Finishing a Game"**, de Derek Yu (criador do Spelunky; relato de prática, não pesquisa): `https://makegames.tumblr.com/post/1136623767/finishing-a-game`
 - **Livros de design de jogos**: *Game Design Workshop* (Tracy Fullerton; criar testando, com protótipos desde cedo) e *The Art of Game Design* (Jesse Schell). Pagos: o autor decide se compra.
 - ***Game Programming Patterns***: o resto do livro (a amostra está lida, abaixo). Grátis no site do autor.
 - **Palestras da GDC** sobre pré-produção e protótipos.
 - **Controles de toque**: manuais da Apple e do Android (tamanho mínimo de toque); Parhi e colegas 2006 (tamanho de alvo para o polegar, citado por Zaman 2010; a conferir na fonte); estudos do grupo da Universidade de York (`yorku.ca/mack/mhci2013a.html`). **Descartado**: Baldauf e colegas 2015 (é sobre o celular como controle **de outra tela**, não sobre jogar na própria tela).
 - Sites bloqueados na rede da sessão (24/11): `gameprogrammingpatterns.com`, `gdcvault.com`, `dl.acm.org`, `en.wikipedia.org`. O cartão de liberação não apareceu para o autor no celular; ele baixa e manda na conversa, ou libera nas configurações do ambiente.
+
+## Politowski, Petrillo, Ullmann e Guéhéneuc (2021) · "Game industry problems: An extensive analysis of the gray literature" (lido em 24/11; `Politowski_et_al_2021_Game_industry_problems_preprint.pdf`, pré-print do arXiv 2009.02440v3; publicado na revista *Information and Software Technology* 134, 2021, com revisão por pares)
+- **O estudo**: **200 relatos de fim de projeto** ("postmortems": o que deu certo e o que deu errado), de 1997 a 2019, com **927 problemas** em 20 tipos. Um dos autores é da Unijuí (RS).
+- **Resultado geral**: 46% dos problemas são de produção, 45% de gestão e 9% de negócio. Os mais comuns: **técnicos e de design do jogo (11% cada)**, depois equipe (8%). **A maior parte das causas é de pessoas, não de tecnologia.** Problemas técnicos e de design diminuíram com o tempo; de marketing foram os que mais cresceram.
+- **As 10 causas mais comuns**: falta de gente; ambiente de trabalho; marketing errado; **subestimar o trabalho** (um relato: estimativa errada em mais de 700%); **visão de design pouco clara**; **jogo sem graça** ("lack of fun"); limites da plataforma e da tecnologia; **design complexo demais**; ferramentas inadequadas; equipe desalinhada.
+- **Sugestões dos autores** (seção 6), as que servem a um autor sozinho:
+  - **Visão clara do design**: menos documento parado, que fica velho logo; **mais tempo de pré-produção, protótipos e testes com jogadores** até o centro do jogo e a diversão estarem claros.
+  - **Achar a diversão**: reservar tempo para polir mecânica, arte e história; testar muito com jogadores.
+  - **Design simples**: simplificar estilo visual, cenário e conquistas; planejar as fases antes de produzir; atenção ao uso da câmera.
+  - **Plataforma**: entender os limites do aparelho-alvo **antes** de se comprometer; o jogo deve **degradar com elegância** em aparelhos fracos e melhorar nos fortes (é o que as qualidades BAIXA a MÁXIMA do Expedição já fazem).
+  - **Ferramentas**: escolher motor e ferramentas **na pré-produção**, porque trocar na produção custa caro.
+  - **Estimativa**: não confiar só na intuição; guardar dados dos projetos passados para estimar os próximos.
+- **Processo**: a maioria dos estúdios divide em pré-produção (equipe pequena, protótipo, achar a diversão), produção e pós-produção. Os relatos quase nunca falam de **testes automáticos**, só de testes com jogadores; os autores suspeitam que o teste é fraco na indústria.
+- **O que ele diz de outros estudos** (seção 5, a conferir nas fontes): Callele 2005 (50 relatos: a maioria dos fracassos vem da **passagem mal feita da pré-produção para a produção**); Petrillo 2009 (20 relatos: escopo, funções inchando e cortes de funções); Kanode e Haddad 2009 (manter o escopo realista e reservar tempo para explorar); **Washburn 2016** (155 relatos: design ambicioso demais 22%, processo 24%, cronograma 25%; conselho: pensar na execução ao desenhar e testar cedo os conceitos-chave); Edholm 2017 (45% dos relatos citam "crunch", trabalho em excesso no fim).
+- **Limites**: relatos escritos por quem quis publicar (mais estúdios que deram certo); classificação feita pelos autores.
+
+## Politowski, Fontoura, Petrillo e Guéhéneuc (2016) · "Are the old days gone? A survey on actual software engineering processes in video game industry" (lido em 24/11; `Politowski_et_al_2016_Old_days_gone_preprint.pdf`; oficina GAS, junto da conferência ICSE 2016)
+- **O estudo**: 20 relatos de projetos de 2010 em diante; o processo de cada um foi desenhado e classificado.
+- **Resultado**: **55% iterativos** (ciclos curtos, cada um entregando algo que funciona), **30% em cascata** (uma fase só começa quando a anterior termina), **10% híbridos** (cascata na pré e pós-produção, ciclos na produção) e **5% improvisados**. 45% usaram práticas ágeis declaradas (como Scrum).
+- **Conclusão**: o modelo em cascata ("planejar tudo para três anos") diminuiu, mas não sumiu; ciclos curtos são o mais comum. Para o Expedição: confirma a regra "protótipo com pergunta" e as entregas por versão.
+- **Limite**: só 20 relatos.
 
 ## Game Programming Patterns, de Robert Nystrom (2014) · amostra oficial (lida em 24/11; `Nystrom_2014_Game_Programming_Patterns_amostra.pdf`: sumário, introdução, cap. 1 e cap. 2)
 Livro sobre **organizar** o código de um jogo (não sobre gráficos ou física). O texto inteiro é grátis em `gameprogrammingpatterns.com`.
@@ -46,6 +72,8 @@ Cerny produziu Crash Bandicoot, Spyro e Jak and Daxter. A palestra é sobre jogo
 - **Documento curto e testado**, não grande e antecipado (Cerny; medição do Game Studios).
 - **Controle feito para o toque, não imitando botões físicos** (Zaman 2010); botões ligados a ações trocáveis (Nystrom, Command).
 - **Organização e testes automáticos desde o começo** (GTA do Guanabara; Nystrom).
+- **Comparando com as pesquisas de relatos de projetos** (Politowski 2021, que também resume Callele, Petrillo, Kanode e Washburn): os problemas mais comuns são exatamente os que o Cerny ataca: **escopo grande demais, estimativa otimista, visão de design pouco clara, jogo sem graça e pré-produção pulada ou mal fechada**. As soluções que os desenvolvedores propõem também batem: mais protótipo e teste com jogadores na pré-produção, documento curto e vivo, design simples, escolher ferramentas e conhecer o aparelho-alvo antes de produzir. **Divergência**: as pesquisas falam pouco de testes automáticos; Nystrom, o Game Studios e o GTA do Guanabara recomendam.
+- **Ciclos curtos** são o processo mais comum hoje (Politowski 2016: 55% iterativos), mas a pré-produção continua separada da produção na maioria dos estúdios (Politowski 2021). Os dois convivem: ciclos curtos **dentro** de cada fase.
 
 ## Claude Code Game Studios (lido em 24/11; conferido no ramo `teste-game-studios` do `imersaogit`)
 Modelo de projeto para o Claude Code (Donchitos, licença MIT) com 49 agentes, 75 comandos e 62 modelos de documento. No ramo há só a instalação (13/11), sem uso.
