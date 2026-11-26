@@ -31,3 +31,4 @@ Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesm
 - 26/11 · Expedição: ideias soltas do autor sobre o problema central anotadas na Lore (8.14).
 - 26/11 · Expedição: Conceito aprovado pelo autor (Fase 0 concluída).
 - 26/11 · Expedição: mapa do material entregue (passo 2), para revisão do autor.
+- 26/11 · Expedição: decidido que o jogo não terá câmera 3D; protótipo 3D vira referência (possível segunda edição). Foco na redução de escopo.
