@@ -29,3 +29,4 @@ Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesm
 - 26/11 · Expedição, Conceito: história principal de 5 a 10 horas; missões extras e exploração livre fora da conta (limite delas no resumo da pré-produção).
 - 26/11 · Expedição, Conceito: item 1 (duas frases, versão A); seis itens preenchidos, falta aprovar a página.
 - 26/11 · Expedição: ideias soltas do autor sobre o problema central anotadas na Lore (8.14).
+- 26/11 · Expedição: Conceito aprovado pelo autor (Fase 0 concluída).
