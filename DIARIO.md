@@ -30,3 +30,4 @@ Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesm
 - 26/11 · Expedição, Conceito: item 1 (duas frases, versão A); seis itens preenchidos, falta aprovar a página.
 - 26/11 · Expedição: ideias soltas do autor sobre o problema central anotadas na Lore (8.14).
 - 26/11 · Expedição: Conceito aprovado pelo autor (Fase 0 concluída).
+- 26/11 · Expedição: mapa do material entregue (passo 2), para revisão do autor.
