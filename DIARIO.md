@@ -34,3 +34,4 @@ Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesm
 - 26/11 · Expedição: decidido que o jogo não terá câmera 3D; protótipo 3D vira referência (possível segunda edição). Foco na redução de escopo.
 - 26/11 · Expedição: nave reduzida (combate espacial como no P5o, pequenos incrementos; resto para a caixa de entrada); pergunta aberta: justificativa do espaço.
 - 26/11 · Expedição: uma história só neste jogo; pool de histórias para a caixa de entrada (documento criado).
+- 26/11 · Expedição: itens 6 e 8 do Mapa aprovados (conteúdo só se necessário, a fase da água fica; ideias soltas na caixa de entrada).
