@@ -23,3 +23,4 @@ Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesm
 - 26/11 · Expedição, Conceito: item 3 decidido (Narrativa, Descoberta e Desafio).
 - 26/11 · Expedição, Conceito: item 4 decidido (explorar a pé, equipar, combater, negociar; pilotar vira apoio).
 - 26/11 · Expedição, Conceito: item 5 aprovado (celular horizontal, Moto G35, um jogador sem internet, espaço em 2D como direção).
+- 26/11 · Expedição, Conceito: item 2 aprovado (ação com história e exploração, desafio, adolescentes e adultos, português, sessões de 10 a 20 min).
