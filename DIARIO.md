@@ -26,3 +26,4 @@ Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesm
 - 26/11 · Expedição, Conceito: item 2 aprovado (ação com história e exploração, desafio, adolescentes e adultos, português, sessões de 10 a 20 min).
 - 26/11 · Expedição, Conceito: 'o que o jogo não é' aprovado; tendência de compras dentro do jogo registrada (não decidida).
 - 26/11 · Expedição, Conceito: primeira versão sem venda (aprender e acabar bem); história pequena: problema central em aberto + problema do jogo resolvível pelas escolhas.
+- 26/11 · Expedição, Conceito: história principal de 5 a 10 horas; missões extras e exploração livre fora da conta (limite delas no resumo da pré-produção).
