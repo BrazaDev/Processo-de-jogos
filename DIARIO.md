@@ -35,3 +35,4 @@ Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesm
 - 26/11 · Expedição: nave reduzida (combate espacial como no P5o, pequenos incrementos; resto para a caixa de entrada); pergunta aberta: justificativa do espaço.
 - 26/11 · Expedição: uma história só neste jogo; pool de histórias para a caixa de entrada (documento criado).
 - 26/11 · Expedição: itens 6 e 8 do Mapa aprovados (conteúdo só se necessário, a fase da água fica; ideias soltas na caixa de entrada).
+- 26/11 · Expedição: item 7 do Mapa aprovado (reputação e morte no centro; títulos e caçada simples; relógio, contêiner roubado, prisão, espionagem e testemunhas na caixa). Revisão do Mapa concluída. Tensão liberdade × história: primeiro tema da pergunta 4.
