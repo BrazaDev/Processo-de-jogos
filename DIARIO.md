@@ -38,3 +38,4 @@ Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesm
 - 26/11 · Expedição: item 7 do Mapa aprovado (reputação e morte no centro; títulos e caçada simples; relógio, contêiner roubado, prisão, espionagem e testemunhas na caixa). Revisão do Mapa concluída. Tensão liberdade × história: primeiro tema da pergunta 4.
 - 26/11 · Expedição: forma do primeiro jogável aprovada (passo 3).
 - 26/11 · Expedição: prazo-limite da pré-produção de 8 semanas (revisão em 21/01/2027).
+- 27/11 · Expedição: relato da fase 25/10 a 24/11 aprovado, com entrevista do autor, 9 propostas para a versão 2 do processo e seis sinais para a revisão de 21/01/2027. Os 5 passos da aplicação estão concluídos.
