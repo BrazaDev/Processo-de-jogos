@@ -39,3 +39,4 @@ Uma linha por ação, com a data. Mais nova embaixo. Escrito pelo Claude no mesm
 - 26/11 · Expedição: forma do primeiro jogável aprovada (passo 3).
 - 26/11 · Expedição: prazo-limite da pré-produção de 8 semanas (revisão em 21/01/2027).
 - 27/11 · Expedição: relato da fase 25/10 a 24/11 aprovado, com entrevista do autor, 9 propostas para a versão 2 do processo e seis sinais para a revisão de 21/01/2027. Os 5 passos da aplicação estão concluídos.
+- 27/11 · Expedição: pergunta 1 da pré-produção iniciada (câmera isométrica como direção; referências de toque lidas; roteiro de observação para o autor). Fim de sessão.
